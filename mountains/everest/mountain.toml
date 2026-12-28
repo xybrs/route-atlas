@@ -1,0 +1,260 @@
+name = "Everest"
+height = 8849
+place = "Himalaya, Nepal and China (Tibet)"
+summit = [27.98832, 86.92509]
+
+# Both terrain pictures are squares centred here. A grey level times `step`, plus `base`, is a height in metres.
+centre = [28.005, 86.92]
+near = { km = 19, base = 4902, step = 0.2 }
+far = { km = 84, base = 1137, step = 1 }
+photographed = "28 March 2022"
+# Whose terrain and photos these are. The picture credits them.
+data = ["Copernicus", "JAXA"]
+
+# Where the camera starts: compass side, degrees above level, metres away, and how far below the summit it aims.
+view = { side = 258, tilt = 24, away = 13200, below = 1350 }
+# The light: a day, a good hour, an hour with a low sun for dark mode, and hours ahead of UTC.
+sun = { month = 5, day = 20, hour = 15.5, low = 18, utc = 5.75 }
+
+peaks = [
+  { name = "Lhotse", height = 8516, at = [27.96199, 86.9325] },
+  { name = "Nuptse", height = 7864, at = [27.96737, 86.88696] },
+  { name = "Changtse", height = 7543, at = [28.02433, 86.91519] },
+  { name = "Pumori", height = 7138, at = [28.01585, 86.82735] },
+  { name = "Makalu", height = 8485, at = [27.89236, 87.08921] },
+  { name = "Cho Oyu", height = 8188, at = [28.09562, 86.65901] },
+  { name = "Ama Dablam", height = 6812, at = [27.86188, 86.85978] },
+  { name = "Chomo Lonzo", height = 7804, at = [27.92963, 87.10642] },
+]
+ice = [
+  { name = "Khumbu Glacier", at = [27.99, 86.845] },
+  { name = "Khumbu Icefall", at = [27.9965, 86.87] },
+  { name = "Western Cwm", at = [27.9795, 86.89] },
+  { name = "Rongbuk Glacier", at = [28.048, 86.885] },
+  { name = "East Rongbuk Glacier", at = [28.043, 86.947] },
+  { name = "Kangshung Glacier", at = [27.987, 86.995] },
+]
+
+[[route]]
+id = "south-col"
+name = "South Col"
+also = "Southeast Ridge"
+side = "Nepal"
+color = "crimson"
+first = { when = "May 1953", by = "Edmund Hillary and Tenzing Norgay" }
+source = "OpenStreetMap"
+about = "The first ascent and the busiest route. The Khumbu Icefall, the Western Cwm, the Lhotse Face to the South Col, then the southeast ridge over the South Summit."
+camps = [
+  { name = "Base camp", height = 5364 },
+  { name = "Camp 1", height = 6065, at = [27.98642, 86.87652] },
+  { name = "Camp 2", height = 6400, at = [27.98156, 86.89914] },
+  { name = "Camp 3", height = 7200 },
+  { name = "Camp 4, South Col", height = 7906, at = [27.97337, 86.93025] },
+  { name = "Balcony", height = 8400 },
+  { name = "South Summit", height = 8749, at = [27.98498, 86.9254] },
+]
+
+[[route]]
+id = "north-col"
+name = "North Col"
+also = "Northeast Ridge"
+side = "Tibet"
+color = "pink"
+first = { when = "May 1960", by = "Wang Fuzhou, Qu Yinhua and Gongbu" }
+source = "OpenStreetMap"
+about = "The other normal route. Up the East Rongbuk Glacier to the North Col, along the windy north ridge, then over the three rock steps. A ladder has stood on the Second Step since 1975."
+camps = [
+  { name = "Intermediate camp", height = 5800 },
+  { name = "ABC", height = 6400, at = [28.03046, 86.94036] },
+  { name = "Camp 1, North Col", height = 7042, at = [28.01637, 86.92332] },
+  { name = "Camp 2", height = 7790, at = [28.00624, 86.9299] },
+  { name = "Camp 3", height = 8230, at = [27.99902, 86.93219] },
+  { name = "Second Step", height = 8610 },
+]
+
+[[route]]
+id = "hornbein-couloir"
+name = "West Ridge and Hornbein Couloir"
+side = "Nepal, finishing in Tibet"
+color = "violet"
+first = { when = "May 1963", by = "Tom Hornbein and Willi Unsoeld" }
+source = "traced"
+about = "From the Western Cwm to the West Shoulder, then out onto the North Face and up a hidden gully. The two went over the top and down the other side, the first traverse of the mountain."
+camps = [
+  { name = "Base camp", height = 5364 },
+  { name = "Camp 1", height = 6065, at = [27.98642, 86.87652] },
+  { name = "Camp 2", height = 6400, at = [27.98156, 86.89914] },
+  { name = "Camp 3 West", height = 7250 },
+  { name = "Camp 4 West", height = 7650 },
+  { name = "Camp 5 West", height = 8300 },
+]
+
+[[route]]
+id = "southwest-face"
+name = "Southwest Face"
+side = "Nepal"
+color = "orange"
+first = { when = "September 1975", by = "Doug Scott and Dougal Haston" }
+source = "traced"
+about = "Six attempts had failed on this wall. The key was a gully at the left end of the rock band. Scott and Haston survived a night out at the South Summit after their oxygen ran out."
+camps = [
+  { name = "Base camp", height = 5364 },
+  { name = "Camp 1", height = 6065, at = [27.98642, 86.87652] },
+  { name = "Camp 2", height = 6400, at = [27.98156, 86.89914] },
+  { name = "Camp 3", height = 7000 },
+  { name = "Camp 4", height = 7220 },
+  { name = "Camp 5", height = 7770 },
+  { name = "Camp 6", height = 8320 },
+  { name = "South Summit", height = 8749, at = [27.98498, 86.9254] },
+]
+
+[[route]]
+id = "west-ridge-direct"
+name = "West Ridge Direct"
+side = "Nepal and Tibet border"
+color = "sky"
+first = { when = "May 1979", by = "Andrej Štremfelj and Nejc Zaplotnik" }
+source = "traced"
+about = "The whole west ridge, from the Lho La to the top. Easy snow on the shoulder ends at 7,650 m, then it is steep rock, hardest above 8,300 m."
+camps = [
+  { name = "Base camp", height = 5364 },
+  { name = "Camp 1, Lho La", height = 6050, at = [28.0101, 86.8764] },
+  { name = "Camp 2", height = 6750 },
+  { name = "Camp 3", height = 7250 },
+  { name = "Camp 4", height = 7650 },
+  { name = "Camp 5", height = 8120 },
+]
+
+[[route]]
+id = "north-face-direct"
+name = "North Face, Hornbein Direct"
+also = "Japanese Couloir"
+side = "Tibet"
+color = "ochre"
+first = { when = "May 1980", by = "Takashi Ozaki and Tsuneo Shigehiro" }
+source = "traced"
+about = "The straightest line on the North Face. The Japanese Couloir runs directly into the Hornbein Couloir, one continuous gully from the glacier to the summit."
+camps = [
+  { name = "Rongbuk Glacier", height = 5640 },
+  { name = "Camp 3", height = 6900 },
+  { name = "Camp 4", height = 7700 },
+  { name = "Camp 5", height = 8350 },
+]
+
+[[route]]
+id = "south-pillar"
+name = "South Pillar"
+side = "Nepal"
+color = "blue"
+first = { when = "May 1980", by = "Andrzej Czok and Jerzy Kukuczka" }
+source = "traced"
+about = "Between the Southwest Face and the South Col, joining the normal route just below the South Summit. The hard rock is right above Camp 4 at 8,000 m."
+camps = [
+  { name = "Base camp", height = 5364 },
+  { name = "Camp 2", height = 6400, at = [27.98156, 86.89914] },
+  { name = "Camp 3", height = 7250 },
+  { name = "Camp 4", height = 8000 },
+  { name = "Camp 5", height = 8300 },
+  { name = "South Summit", height = 8749, at = [27.98498, 86.9254] },
+]
+
+[[route]]
+id = "messner-solo"
+name = "Messner Solo"
+side = "Tibet"
+color = "green"
+first = { when = "August 1980", by = "Reinhold Messner" }
+source = "traced"
+about = "Three days alone, during the monsoon, without oxygen. Deep snow on the ridge pushed Messner out across the North Face and into the Great Couloir."
+camps = [
+  { name = "Intermediate camp", height = 5800 },
+  { name = "ABC", height = 6500, at = [28.03046, 86.94036] },
+  { name = "North Col", height = 7042, at = [28.01637, 86.92332] },
+  { name = "Bivouac 1", height = 7800 },
+  { name = "Bivouac 2", height = 8200 },
+]
+
+[[route]]
+id = "southwest-pillar"
+name = "Southwest Pillar"
+also = "Soviet Route"
+side = "Nepal"
+color = "green"
+first = { when = "May 1982", by = "Vladimir Balyberdin and Eduard Myslovsky, then nine more" }
+source = "traced"
+about = "The rock pillar on the left edge of the Southwest Face, up to the west ridge at 8,296 m. Eleven climbers reached the top."
+camps = [
+  { name = "Base camp", height = 5364 },
+  { name = "Camp 1", height = 6500 },
+  { name = "Camp 3", height = 7850 },
+  { name = "Camp 4", height = 8200 },
+]
+
+[[route]]
+id = "kangshung-face"
+name = "Kangshung Face"
+also = "American Buttress"
+side = "Tibet, east side"
+color = "violet"
+first = { when = "October 1983", by = "Carlos Buhler, Kim Momb and Lou Reichardt" }
+source = "traced"
+about = "The remote east face. A steep rock buttress leads to vast snow slopes that meet the southeast ridge near the South Summit."
+camps = [
+  { name = "Base camp", height = 5200 },
+  { name = "Camp 1", height = 5730 },
+  { name = "Camp 2", height = 6125 },
+  { name = "Helmet camp", height = 6500 },
+  { name = "Camp 4", height = 7150 },
+  { name = "Camp 5", height = 7600 },
+  { name = "Camp 6", height = 7900 },
+  { name = "South Summit", height = 8749, at = [27.98498, 86.9254] },
+]
+
+[[route]]
+id = "great-couloir"
+name = "Great Couloir"
+also = "White Limbo"
+side = "Tibet"
+color = "blue"
+first = { when = "October 1984", by = "Tim Macartney-Snape and Greg Mortimer" }
+source = "traced"
+about = "A new line straight into the Great Couloir by a team of five Australians, without oxygen or high-altitude porters."
+camps = [
+  { name = "Rongbuk Glacier", height = 5640 },
+  { name = "Camp 1", height = 5800 },
+  { name = "Camp 2", height = 6900 },
+  { name = "Camp 3", height = 7500 },
+  { name = "Camp 4", height = 8100 },
+]
+
+[[route]]
+id = "neverest-buttress"
+name = "Neverest Buttress"
+side = "Tibet, east side"
+color = "sky"
+first = { when = "May 1988", by = "Stephen Venables" }
+source = "traced"
+about = "Four climbers took the left-hand buttress of the Kangshung Face to the South Col. Venables went on alone to the top without oxygen and spent a night in the open on the way down."
+camps = [
+  { name = "Base camp", height = 5200 },
+  { name = "Camp 2", height = 7450 },
+  { name = "South Col", height = 7906, at = [27.97337, 86.93025] },
+  { name = "South Summit", height = 8749, at = [27.98498, 86.9254] },
+]
+
+[[route]]
+id = "northeast-ridge"
+name = "Complete Northeast Ridge"
+side = "Tibet"
+color = "orange"
+first = { when = "May 1995", by = "Kiyoshi Furuno, Shigeki Imoto and four Sherpas" }
+source = "traced"
+about = "The full ridge from the Rapu La, over the Pinnacles above 8,000 m where Peter Boardman and Joe Tasker vanished in 1982."
+camps = [
+  { name = "ABC", height = 6400 },
+  { name = "Rapu La", height = 6501, at = [28.01867, 86.9635] },
+  { name = "Camp 4", height = 7100 },
+  { name = "Camp 5", height = 7850 },
+  { name = "Camp 6", height = 8350 },
+  { name = "Camp 7", height = 8560 },
+]

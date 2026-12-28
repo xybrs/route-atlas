@@ -1,0 +1,190 @@
+name = "Nanga Parbat"
+height = 8126
+place = "Western Himalaya, Pakistan"
+summit = [35.23861, 74.58924]
+
+# Both terrain pictures are squares centred here. A grey level times `step`, plus `base`, is a height in metres.
+centre = [35.25, 74.56]
+near = { km = 26, base = 2059, step = 0.2 }
+far = { km = 90, base = 1002, step = 1 }
+photographed = "14 July 2023"
+# Whose terrain and photos these are. The picture credits them.
+data = ["Copernicus", "JAXA"]
+
+# Where the camera starts: compass side, degrees above level, metres away, and how far below the summit it aims.
+view = { side = 166, tilt = 10, away = 18800, below = 2350 }
+# The light: a day, a good hour, an hour with a low sun for dark mode, and hours ahead of UTC.
+sun = { month = 7, day = 5, hour = 7.4, low = 5.25, utc = 5 }
+
+peaks = [
+  { name = "Rakhiot Peak", height = 7070, at = [35.25859, 74.63748] },
+  { name = "North Peak", height = 7816, at = [35.2568, 74.58758] },
+  { name = "Silberzacken", height = 7597, at = [35.26289, 74.60895] },
+  { name = "Mazeno Peak", height = 7120, at = [35.22716, 74.55463] },
+  { name = "Ganalo Peak", height = 6606, at = [35.28845, 74.55407] },
+  { name = "Chongra Peak", height = 6830, at = [35.32269, 74.6752] },
+]
+ice = [
+  { name = "Diamir Glacier", at = [35.263, 74.508] },
+  { name = "Rakhiot Glacier", at = [35.313, 74.608] },
+  { name = "Bazhin Glacier", at = [35.213, 74.64201] },
+  { name = "Diama Glacier", at = [35.274, 74.566] },
+  { name = "Rupal Glacier", at = [35.168, 74.54] },
+  { name = "Mazeno Glacier", at = [35.188, 74.506] },
+]
+
+[[route]]
+id = "rakhiot"
+name = "Rakhiot Route"
+also = "Buhl Route"
+side = "Rakhiot flank and east ridge"
+color = "pink"
+first = { when = "July 1953", by = "Hermann Buhl" }
+source = "traced"
+about = "The gentlest and by far the longest way up. Buhl left the last camp at 6,900 m alone, crossed the Silver Saddle and its plateau, and reached the top without oxygen at seven in the evening. It is the only 8,000 m peak first climbed solo."
+camps = [
+  { name = "Base camp", height = 3967 },
+  { name = "Camp 1", height = 4500 },
+  { name = "Camp 2", height = 5300 },
+  { name = "Camp 3", height = 6200 },
+  { name = "Camp 4", height = 6700 },
+  { name = "Camp 5", height = 6900, at = [35.2602, 74.6262] },
+  { name = "Silver Saddle", height = 7451, at = [35.2604, 74.612] },
+]
+
+[[route]]
+id = "kinshofer"
+name = "Kinshofer Route"
+side = "Diamir Face"
+color = "crimson"
+first = { when = "June 1962", by = "Toni Kinshofer, Siegfried Löw and Anderl Mannhardt" }
+source = "traced"
+about = "The normal route today. A steep snow couloir leads to the Kinshofer Wall, a rock step hung with old ropes just below Camp 2, then ice slopes to the Bazhin basin. The first party went by the Bazhin Gap; this is the modern direct finish."
+camps = [
+  { name = "Base camp", height = 4200 },
+  { name = "Camp 1", height = 4900 },
+  { name = "Kinshofer Wall", height = 5900 },
+  { name = "Camp 2", height = 6100 },
+  { name = "Camp 3", height = 6700 },
+  { name = "Camp 4", height = 7200 },
+]
+
+[[route]]
+id = "rupal-direct"
+name = "Rupal Direct"
+also = "Messner Route"
+side = "Rupal Face"
+color = "orange"
+first = { when = "June 1970", by = "Günther and Reinhold Messner" }
+source = "traced"
+about = "The first way up the Rupal Face, about 4,500 m from foot to summit. The crux is the Merkl Couloir above 7,350 m. The brothers could not go back that way and crossed over to the Diamir side, where Günther was killed."
+camps = [
+  { name = "Base camp", height = 3560 },
+  { name = "Camp 1", height = 4700 },
+  { name = "Camp 2", height = 5500 },
+  { name = "Camp 3", height = 5900 },
+  { name = "Camp 4", height = 6700 },
+  { name = "Camp 5", height = 7350 },
+  { name = "Merkl Couloir", height = 7600 },
+]
+
+[[route]]
+id = "schell"
+name = "Schell Route"
+side = "Rupal side, southwest ridge"
+color = "sky"
+first = { when = "August 1976", by = "Hanns Schell, Robert Schauer, Hilmar Sturm and Siegfried Gimpel" }
+source = "traced"
+about = "Four friends and a doctor took the rib on the left edge of the Rupal Face to the Mazeno Gap at 6,940 m, then crossed the head of the Diamir Face. Stonefall above Camp 1 was the most dangerous part."
+camps = [
+  { name = "Rupal valley", height = 3660 },
+  { name = "Camp 1", height = 5050 },
+  { name = "Camp 2", height = 6000 },
+  { name = "Camp 3", height = 6900 },
+  { name = "Camp 4", height = 7400 },
+]
+
+[[route]]
+id = "messner-solo"
+name = "Messner Solo"
+side = "Diamir Face"
+color = "blue"
+first = { when = "August 1978", by = "Reinhold Messner" }
+source = "traced"
+about = "A new line up the right side of the Diamir Face, alone from the bottom to the top with three bivouacs. It was the first complete solo climb of an 8,000 m peak."
+camps = [
+  { name = "Base camp", height = 4200 },
+  { name = "Bivouac 1", height = 4800 },
+  { name = "Bivouac 2", height = 6400 },
+  { name = "Bivouac 3", height = 7400 },
+]
+
+[[route]]
+id = "southeast-pillar"
+name = "Southeast Pillar"
+side = "Rupal Face"
+color = "ochre"
+first = { when = "July 1985", by = "Jerzy Kukuczka, Zygmunt Heinrich, Sławomir Łobodziński and Carlos Carsolio" }
+source = "traced"
+about = "The right-hand limit of the Rupal Face: a 2,000 m couloir raked by stonefall, then the upper pillar to the South Summit. Ueli Bühler got as far as that lower top in 1982."
+camps = [
+  { name = "Base camp", height = 3560 },
+  { name = "Camp 1", height = 4800 },
+  { name = "Camp 2", height = 5330 },
+  { name = "Camp 3", height = 6200 },
+  { name = "Camp 4", height = 7400 },
+  { name = "Camp 5", height = 7600 },
+  { name = "South Summit", height = 8042, at = [35.2383, 74.5912] },
+]
+
+[[route]]
+id = "silberzacken-pillar"
+name = "Silberzacken Pillar"
+side = "Rakhiot Face"
+color = "blue"
+first = { when = "July 1995", by = "Hiroshi Sakai, Takeshi Akiyama and Yukio Yabe" }
+source = "traced"
+about = "Straight up the northeast pillar below the Silberzacken, on granite and ice, to join Buhl's route on the Silver Plateau."
+camps = [
+  { name = "Rakhiot side", height = 3967 },
+  { name = "Base camp", height = 4500 },
+  { name = "Camp 1", height = 5300 },
+  { name = "Camp 2", height = 5900 },
+  { name = "Camp 3", height = 6700 },
+  { name = "Camp 4", height = 7350 },
+]
+
+[[route]]
+id = "house-anderson"
+name = "House–Anderson"
+also = "Central Pillar"
+side = "Rupal Face"
+color = "violet"
+first = { when = "September 2005", by = "Steve House and Vince Anderson" }
+grade = "M5 X, 5.9, WI4"
+source = "traced"
+about = "The central pillar of the Rupal Face in alpine style: two people, six days up, everything they needed on their backs. It changed what climbers thought was possible on big Himalayan walls."
+camps = [
+  { name = "Base camp", height = 3560 },
+  { name = "Bivouac 1", height = 5000 },
+  { name = "Bivouac 2", height = 5400 },
+  { name = "Bivouac 3", height = 6000 },
+  { name = "Bivouac 4", height = 6700 },
+  { name = "Bivouac 5", height = 7400 },
+]
+
+[[route]]
+id = "mazeno-ridge"
+name = "Mazeno Ridge"
+side = "West ridge"
+color = "green"
+first = { when = "July 2012", by = "Sandy Allan and Rick Allen" }
+source = "traced"
+about = "The longest ridge on any 8,000 m peak, over a string of 7,000 m tops before the climb proper begins. Allan and Allen spent 18 days on the mountain and came down the Diamir side out of food."
+camps = [
+  { name = "Rupal valley", height = 3660 },
+  { name = "Camp 1", height = 5650 },
+  { name = "Camp 2", height = 6100 },
+  { name = "Camp 4", height = 6450 },
+  { name = "High camp", height = 7200 },
+]

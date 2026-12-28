@@ -1,0 +1,53 @@
+name = "Musa ka Musalla"
+height = 4080
+place = "Between the Siran and Kaghan valleys, Pakistan"
+summit = [34.71532, 73.36115]
+
+# Both terrain pictures are squares centred here. A grey level times `step`, plus `base`, is a height in metres.
+centre = [34.685, 73.335]
+near = { km = 22, base = 1036, step = 0.2 }
+far = { km = 72, base = 522, step = 1 }
+photographed = "25 April 2021"
+# Whose terrain and photos these are. The picture credits them.
+data = ["Copernicus"]
+
+# Where the camera starts: compass side, degrees above level, metres away, and how far below the summit it aims.
+view = { side = 204, tilt = 22, away = 15500, below = 1000 }
+# The light: a day, a good hour, an hour with a low sun for dark mode, and hours ahead of UTC.
+sun = { month = 12, day = 26, hour = 9.8, low = 16.6, utc = 5 }
+
+peaks = [
+  { name = "Makra Peak", height = 3885, at = [34.57539, 73.496] },
+]
+ice = [
+  { name = "Siran valley", at = [34.66, 73.25601] },
+  { name = "Kaghan valley", at = [34.65, 73.44] },
+]
+
+[[route]]
+id = "siran"
+name = "Siran side"
+side = "From the west, starting at Mandagucha"
+color = "crimson"
+source = "OpenStreetMap"
+about = "The usual way, and the one used in winter. Forest from Mandagucha past Jacha to the camp at Dhor, up to the Khori meadows and the saddle at Gali, then about 900 m of open snow slope to the shrine on top."
+camps = [
+  { name = "Mandagucha", height = 1620 },
+  { name = "Jacha", height = 1700, at = [34.6664, 73.2611] },
+  { name = "Dhor", height = 2010, at = [34.68, 73.3027] },
+  { name = "Khori", height = 2720, at = [34.6946, 73.321] },
+  { name = "Gali saddle", height = 3130, at = [34.7053, 73.3345] },
+]
+
+[[route]]
+id = "kaghan"
+name = "Kaghan side"
+side = "From the southeast, starting at Nadi Bangla"
+color = "blue"
+source = "OpenStreetMap"
+about = "Starts at the old rest house at Nadi Bangla and follows the Munro Trail. A long traverse through forest, then up to a high open ridge and west along it to the summit."
+camps = [
+  { name = "Nadi Bangla", height = 2400 },
+  { name = "Ridge above Sharan", height = 3260, at = [34.6977, 73.4] },
+  { name = "Summit ridge", height = 3930, at = [34.7096, 73.3687] },
+]

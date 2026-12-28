@@ -1,0 +1,94 @@
+name = "Rakaposhi"
+height = 7788
+place = "Karakoram, above Hunza and Nagar, Pakistan"
+summit = [36.14261, 74.48789]
+
+# Both terrain pictures are squares centred here. A grey level times `step`, plus `base`, is a height in metres.
+centre = [36.142, 74.485]
+near = { km = 21, base = 1822, step = 0.2 }
+far = { km = 80, base = 1287, step = 1 }
+photographed = "4 August 2018"
+# Whose terrain and photos these are. The picture credits them.
+data = ["Copernicus", "JAXA"]
+
+# Where the camera starts: compass side, degrees above level, metres away, and how far below the summit it aims.
+view = { side = 356, tilt = 9, away = 18500, below = 2250 }
+# The light: a day, a good hour, an hour with a low sun for dark mode, and hours ahead of UTC.
+sun = { month = 7, day = 10, hour = 8, low = 5.4, utc = 5 }
+
+peaks = [
+  { name = "Monk's Head", height = 6340, at = [36.12402, 74.46786] },
+  { name = "Diran", height = 7266, at = [36.12184, 74.6592] },
+  { name = "Ultar Sar", height = 7388, at = [36.39606, 74.71295] },
+  { name = "Shispare", height = 7611, at = [36.44122, 74.67911] },
+  { name = "Haramosh", height = 7409, at = [35.84116, 74.89809] },
+  { name = "Malubiting", height = 7458, at = [36.00247, 74.8762] },
+]
+ice = [
+  { name = "Biro Glacier", at = [36.136, 74.433] },
+  { name = "Kunti Glacier", at = [36.108, 74.447] },
+  { name = "Ghulmet Glacier", at = [36.188, 74.511] },
+  { name = "Pisan Glacier", at = [36.186, 74.484] },
+  { name = "Minapin Glacier", at = [36.19, 74.57] },
+  { name = "Sulgin Glacier", at = [36.092, 74.484] },
+]
+
+[[route]]
+id = "southwest-spur"
+name = "Southwest Spur"
+side = "Southwest spur and ridge"
+color = "crimson"
+first = { when = "June 1958", by = "Mike Banks and Tom Patey" }
+source = "traced"
+about = "The first ascent, twenty years after the first try. A spur broken by rock towers leads to a 600 m slope of 50 to 60 degree ice, up to the rounded Monk's Head, then over a col to the long upper ridge. Considered the easiest way up, though nothing about it is short."
+camps = [
+  { name = "Base camp", height = 4200 },
+  { name = "Monk's Head", height = 6340, at = [36.12402, 74.46786] },
+  { name = "Col", height = 6400, at = [36.1236, 74.4715] },
+]
+
+[[route]]
+id = "northwest-ridge"
+name = "Northwest Ridge"
+side = "Northwest ridge from the Biro Glacier"
+color = "blue"
+first = { when = "summer 1979", by = "a Polish and Pakistani expedition" }
+source = "traced"
+about = "About ten kilometres of ridge, with several rock towers to get around. More technical than the Southwest Spur, less so than the north side. An Irish team had tried it in 1964."
+camps = [
+  { name = "Biro Glacier", height = 3700 },
+  { name = "Camp 1", height = 4800 },
+  { name = "Camp 2", height = 6200 },
+  { name = "Camp 3", height = 6350 },
+]
+
+[[route]]
+id = "north-spur"
+name = "North Spur"
+also = "Japanese Spur"
+side = "North side, facing Hunza"
+color = "orange"
+first = { when = "August 1979", by = "Eiho Ohtani and Matsushi Yamashita" }
+source = "traced"
+about = "The elegant blade you see from the Karakoram Highway. A couloir reaches the crest at 5,500 m, with rock bands and an ice step above. The Waseda team fixed 5,000 m of rope over six weeks; a Canadian trio repeated it in 1984 with far less."
+camps = [
+  { name = "Ghulmet Glacier", height = 3620 },
+  { name = "Ridge crest", height = 5500 },
+  { name = "Rock band", height = 6400 },
+  { name = "Bivouac", height = 7600 },
+]
+
+[[route]]
+id = "south-face"
+name = "South Face and Southeast Ridge"
+side = "South side, Sulgin Glacier"
+color = "violet"
+first = { when = "July 2019", by = "Kazuya Hiraide and Kenro Nakajima" }
+source = "traced"
+about = "A new way up the hidden side: an icefall, a snow face and an ice wall onto the southeast ridge, then two days sitting out a storm at 6,800 m. Won a Piolet d'Or."
+camps = [
+  { name = "Base camp", height = 3660 },
+  { name = "Camp 1", height = 5200 },
+  { name = "Camp 2", height = 6200 },
+  { name = "Camp 3", height = 6800 },
+]

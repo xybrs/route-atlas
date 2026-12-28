@@ -1,0 +1,9 @@
+[package]
+name = "atlas"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ground = { path = "../ground" }
+roxmltree = { version = "0.21", default-features = false }
+serde = { version = "1", features = ["derive"] }

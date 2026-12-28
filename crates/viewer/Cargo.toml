@@ -1,0 +1,24 @@
+[package]
+name = "viewer"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ground = { path = "../ground" }
+js-sys = "0.3"
+wasm-bindgen = "0.2"
+web-sys = { version = "0.3", features = [
+    "console",
+    "HtmlCanvasElement",
+    "ImageBitmap",
+    "WebGl2RenderingContext",
+    "WebGlActiveInfo",
+    "WebGlBuffer",
+    "WebGlContextAttributes",
+    "WebGlPowerPreference",
+    "WebGlProgram",
+    "WebGlShader",
+    "WebGlTexture",
+    "WebGlUniformLocation",
+    "WebGlVertexArrayObject",
+] }

@@ -1,0 +1,205 @@
+name = "K2"
+height = 8611
+place = "Karakoram, Pakistan and China"
+summit = [35.88194, 76.51403]
+
+# Both terrain pictures are squares centred here. A grey level times `step`, plus `base`, is a height in metres.
+centre = [35.879, 76.508]
+near = { km = 17, base = 4786, step = 0.2 }
+far = { km = 84, base = 3201, step = 1 }
+photographed = "1 July 2022"
+# Whose terrain and photos these are. The picture credits them.
+data = ["Copernicus", "JAXA"]
+
+# Where the camera starts: compass side, degrees above level, metres away, and how far below the summit it aims.
+view = { side = 172, tilt = 9, away = 13800, below = 1650 }
+# The light: a day, a good hour, an hour with a low sun for dark mode, and hours ahead of UTC.
+sun = { month = 7, day = 25, hour = 7.2, low = 5.35, utc = 5 }
+
+peaks = [
+  { name = "Angelus", height = 6802, at = [35.84907, 76.49117] },
+  { name = "Broad Peak", height = 8051, at = [35.81369, 76.56556] },
+  { name = "Skyang Kangri", height = 7545, at = [35.92408, 76.56451] },
+  { name = "Gasherbrum IV", height = 7925, at = [35.75959, 76.6153] },
+  { name = "Gasherbrum I", height = 8080, at = [35.72402, 76.69655] },
+  { name = "Gasherbrum II", height = 8034, at = [35.7579, 76.65279] },
+  { name = "Chogolisa", height = 7668, at = [35.61224, 76.57362] },
+  { name = "Masherbrum", height = 7821, at = [35.64272, 76.30695] },
+  { name = "Muztagh Tower", height = 7276, at = [35.82903, 76.36112] },
+]
+ice = [
+  { name = "Godwin-Austen Glacier", at = [35.8545, 76.5495] },
+  { name = "Savoia Glacier", at = [35.865, 76.4685] },
+  { name = "K2 Glacier", at = [35.924, 76.495] },
+  { name = "De Filippi Glacier", at = [35.852, 76.512] },
+  { name = "Upper Godwin-Austen", at = [35.893, 76.572] },
+]
+
+[[route]]
+id = "abruzzi"
+name = "Abruzzi Spur"
+side = "Southeast ridge, Pakistan"
+color = "crimson"
+first = { when = "July 1954", by = "Achille Compagnoni and Lino Lacedelli" }
+source = "traced"
+about = "The line of the first ascent, and still the way about three in four climbers go. A rock chimney at 6,600 m, the broken Black Pyramid, then the snowy Shoulder. The last obstacle is the Bottleneck, a couloir directly under a wall of ice cliffs."
+camps = [
+  { name = "Base camp", height = 5000 },
+  { name = "ABC", height = 5300 },
+  { name = "Camp 1", height = 6050 },
+  { name = "House's Chimney", height = 6600 },
+  { name = "Camp 2", height = 6700 },
+  { name = "Black Pyramid", height = 7000 },
+  { name = "Camp 3", height = 7300 },
+  { name = "Camp 4, Shoulder", height = 7750 },
+  { name = "Bottleneck", height = 8200 },
+]
+
+[[route]]
+id = "northeast-ridge"
+name = "Northeast Ridge"
+side = "Northeast ridge and East Face, Pakistan"
+color = "pink"
+first = { when = "September 1978", by = "Louis Reichardt and Jim Wickwire" }
+source = "traced"
+about = "A long, heavily corniced ridge that a Polish team pioneered in 1976. The Americans left the crest at about 7,700 m and crossed the top of the East Face to finish up the Abruzzi. Never repeated."
+camps = [
+  { name = "Base camp", height = 5000 },
+  { name = "Camp 1", height = 5600 },
+  { name = "Camp 2", height = 6150 },
+  { name = "Camp 3", height = 6750 },
+  { name = "Camp 4", height = 6950 },
+  { name = "Camp 5", height = 7700 },
+  { name = "Camp 6", height = 7870 },
+]
+
+[[route]]
+id = "west-ridge"
+name = "West Ridge"
+side = "Southwest ridge, Pakistan"
+color = "green"
+first = { when = "August 1981", by = "Eiho Ohtani and Nazir Sabir" }
+source = "traced"
+about = "From the Savoia Glacier to a saddle at 6,590 m, then rock steps and snowfields beside the crest. The Japanese team fixed 5,500 m of rope. Nazir Sabir, from Hunza, and Ohtani finished across the southwest face to the top of the Magic Line."
+camps = [
+  { name = "Savoia Glacier", height = 5350 },
+  { name = "Camp 1", height = 5800 },
+  { name = "Camp 2, saddle", height = 6590 },
+  { name = "Camp 3", height = 7100 },
+  { name = "Camp 4", height = 7650 },
+  { name = "Camp 5", height = 8050 },
+]
+
+[[route]]
+id = "north-ridge"
+name = "North Ridge"
+side = "North side, China"
+color = "blue"
+first = { when = "August 1982", by = "Naoe Sakashita, Yukihiro Yanagisawa and Hiroshi Yoshino" }
+source = "traced"
+about = "The great northern spur, reached by a long approach across the Shaksgam River. Climbed without bottled oxygen, mostly just west of the crest, then left across a steep hanging glacier and up a couloir to the summit."
+camps = [
+  { name = "K2 Glacier", height = 5130 },
+  { name = "Camp 1", height = 5800 },
+  { name = "Camp 2", height = 6600 },
+  { name = "Camp 3", height = 7550 },
+  { name = "Camp 4", height = 7850 },
+]
+
+[[route]]
+id = "polish-line"
+name = "Polish Line"
+side = "South Face, Pakistan"
+color = "orange"
+first = { when = "July 1986", by = "Jerzy Kukuczka and Tadeusz Piotrowski" }
+source = "traced"
+about = "Straight up the South Face through a curved gully called the Hockey Stick, with a near-vertical 100 m rock wall above 8,200 m. The avalanche danger is extreme and nobody has repeated it. Piotrowski died on the way down."
+camps = [
+  { name = "Base camp", height = 5000 },
+  { name = "Camp 1", height = 6000 },
+  { name = "Camp 2", height = 6400 },
+  { name = "Bivouac 1", height = 7200 },
+  { name = "Bivouac 2", height = 7800 },
+  { name = "Bivouac 3", height = 8200 },
+]
+
+[[route]]
+id = "magic-line"
+name = "Magic Line"
+side = "South-southwest pillar, Pakistan"
+color = "violet"
+first = { when = "August 1986", by = "Wojciech Wróż, Przemysław Piasecki and Peter Božik" }
+source = "traced"
+about = "The pillar Messner named and turned away from: a sustained mix of rock and ice from the Negrotto Col to the top. Wróż died on the descent. Jordi Corominas made the second ascent in 2004."
+camps = [
+  { name = "Base camp", height = 5000 },
+  { name = "Camp 1, Negrotto Col", height = 6300 },
+  { name = "Camp 2", height = 6950 },
+  { name = "Camp 3", height = 7500 },
+  { name = "Bivouac 1", height = 8000 },
+  { name = "Bivouac 2", height = 8400 },
+]
+
+[[route]]
+id = "northwest-face"
+name = "Northwest Face"
+side = "North side, China"
+color = "ochre"
+first = { when = "August 1990", by = "Hirotaka Imamura and Hideji Nazuka" }
+source = "traced"
+about = "A spur near the Savoia Saddle, a glacier terrace, then a long diagonal gully that meets the 1982 line at about 7,800 m."
+camps = [
+  { name = "K2 Glacier", height = 5130 },
+  { name = "Camp 4", height = 7650 },
+  { name = "Camp 5", height = 7950 },
+]
+
+[[route]]
+id = "northwest-ridge"
+name = "Northwest Ridge"
+side = "Northwest ridge, from Pakistan into China"
+color = "sky"
+first = { when = "August 1991", by = "Pierre Béghin and Christophe Profit" }
+source = "traced"
+about = "Up from the Savoia Glacier and over into the northwest face. Two men sharing one small tent, who joined the Japanese line for the hanging glacier and summit couloir."
+camps = [
+  { name = "Savoia Glacier", height = 5600 },
+  { name = "Bivouac 1", height = 6900 },
+  { name = "Bivouac 2", height = 7950 },
+]
+
+[[route]]
+id = "cesen"
+name = "Česen Route"
+also = "Basque Route"
+side = "South-southeast spur, Pakistan"
+color = "blue"
+first = { when = "June 1994", by = "Juan Oiarzabal, Alberto and Félix Iñurrategi, Enrique de Pablo and Joan Tomàs" }
+source = "traced"
+about = "A steep spur just left of the Abruzzi that meets it on the Shoulder and so avoids the Black Pyramid. Tomo Česen climbed it alone to the Shoulder in 1986; the Basque team took it to the top."
+camps = [
+  { name = "Base camp", height = 5000 },
+  { name = "Camp 1", height = 6400 },
+  { name = "Camp 2", height = 7100 },
+  { name = "Shoulder", height = 7750 },
+  { name = "Bottleneck", height = 8200 },
+]
+
+[[route]]
+id = "west-face"
+name = "West Face"
+side = "West Face, Pakistan"
+color = "pink"
+first = { when = "August 2007", by = "a Russian team, eleven of whom reached the top" }
+source = "traced"
+about = "A direct line up a rock wall that starts at about 6,500 m, with vertical and overhanging steps. It took more than two months, without bottled oxygen."
+camps = [
+  { name = "Savoia Glacier", height = 5600 },
+  { name = "Camp 1", height = 6200 },
+  { name = "Camp 2", height = 6500 },
+  { name = "Camp 3", height = 6850 },
+  { name = "Camp 4", height = 7200 },
+  { name = "Camp 5", height = 7500 },
+  { name = "Camp 6", height = 8100 },
+  { name = "Camp 7", height = 8400 },
+]

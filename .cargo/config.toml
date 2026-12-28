@@ -1,0 +1,2 @@
+[alias]
+site = "run --release -p site --"

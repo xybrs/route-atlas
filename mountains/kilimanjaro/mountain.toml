@@ -1,0 +1,162 @@
+name = "Kilimanjaro"
+height = 5895
+place = "Tanzania"
+summit = [-3.07637, 37.3537]
+
+# Both terrain pictures are squares centred here. A grey level times `step`, plus `base`, is a height in metres.
+centre = [-3.085, 37.35]
+near = { km = 56, base = 826, step = 0.2 }
+far = { km = 120, base = 684, step = 1 }
+photographed = "nine dates, 2018 to 2024"
+# Whose terrain and photos these are. The picture credits them.
+data = ["Copernicus"]
+
+# Where the camera starts: compass side, degrees above level, metres away, and how far below the summit it aims.
+view = { side = 202, tilt = 19, away = 36000, below = 1500 }
+# The light: a day, a good hour, an hour with a low sun for dark mode, and hours ahead of UTC.
+sun = { month = 1, day = 20, hour = 8.6, low = 18.2, utc = 3 }
+
+peaks = [
+  { name = "Mawenzi", height = 5149, at = [-3.0969, 37.4555] },
+  { name = "Shira Ridge", height = 3962, at = [-3.054, 37.223] },
+]
+ice = [
+  { name = "Shira Plateau", at = [-3.025, 37.26] },
+  { name = "The Saddle", at = [-3.088, 37.42] },
+]
+
+[[route]]
+id = "lemosho"
+name = "Lemosho"
+side = "From the west, over the Shira Plateau"
+color = "crimson"
+takes = "6 to 8 days"
+source = "OpenStreetMap"
+about = "A quiet start in the forest and across the Shira Plateau, then the southern circuit under the ice. Longer than Machame, which gives you more time to acclimatise."
+camps = [
+  { name = "Lemosho trailhead", height = 2260 },
+  { name = "Mti Mkubwa Camp", height = 2750, at = [-2.99657, 37.175] },
+  { name = "Shira 1 Camp", height = 3610, at = [-3.01314, 37.22924] },
+  { name = "Shira 2 Camp", height = 3850, at = [-3.0545, 37.27619] },
+  { name = "Lava Tower", height = 4600, at = [-3.06772, 37.32753] },
+  { name = "Barranco Camp", height = 3900, at = [-3.09407, 37.32947] },
+  { name = "Karanga Camp", height = 3995, at = [-3.11218, 37.35448] },
+  { name = "Barafu Camp", height = 4673, at = [-3.09947, 37.378] },
+]
+
+[[route]]
+id = "shira"
+name = "Shira"
+side = "From the west, starting on the plateau"
+color = "orange"
+takes = "6 to 7 days"
+source = "OpenStreetMap"
+about = "The Lemosho line with a drive to 3,400 m at the start. You skip the forest, but you also begin high with no acclimatisation."
+camps = [
+  { name = "Morum Barrier", height = 3407 },
+  { name = "Shira 1 Camp", height = 3610, at = [-3.01314, 37.22924] },
+  { name = "Shira 2 Camp", height = 3850, at = [-3.0545, 37.27619] },
+  { name = "Lava Tower", height = 4600, at = [-3.06772, 37.32753] },
+  { name = "Barranco Camp", height = 3900, at = [-3.09407, 37.32947] },
+  { name = "Karanga Camp", height = 3995, at = [-3.11218, 37.35448] },
+  { name = "Barafu Camp", height = 4673, at = [-3.09947, 37.378] },
+]
+
+[[route]]
+id = "machame"
+name = "Machame"
+side = "From the south"
+color = "violet"
+takes = "6 to 7 days"
+source = "OpenStreetMap"
+about = "The most popular camping route. Up to Lava Tower and back down to Barranco to acclimatise, then the Barranco Wall and a night climb from Barafu."
+camps = [
+  { name = "Machame Gate", height = 1800 },
+  { name = "Machame Camp", height = 2835, at = [-3.0953, 37.26615] },
+  { name = "Shira Cave Camp", height = 3750, at = [-3.06731, 37.27664] },
+  { name = "Lava Tower", height = 4600, at = [-3.06772, 37.32753] },
+  { name = "Barranco Camp", height = 3900, at = [-3.09407, 37.32947] },
+  { name = "Karanga Camp", height = 3995, at = [-3.11218, 37.35448] },
+  { name = "Barafu Camp", height = 4673, at = [-3.09947, 37.378] },
+]
+
+[[route]]
+id = "umbwe"
+name = "Umbwe"
+side = "From the south, the most direct"
+color = "green"
+takes = "5 to 6 days"
+source = "OpenStreetMap"
+about = "The shortest and steepest way to Barranco. Hard work, and height gained too fast for most people to acclimatise well."
+camps = [
+  { name = "Umbwe Gate", height = 1800 },
+  { name = "Umbwe Cave Camp", height = 2850, at = [-3.12761, 37.31132] },
+  { name = "Barranco Camp", height = 3900, at = [-3.09407, 37.32947] },
+  { name = "Karanga Camp", height = 3995, at = [-3.11218, 37.35448] },
+  { name = "Barafu Camp", height = 4673, at = [-3.09947, 37.378] },
+]
+
+[[route]]
+id = "mweka"
+name = "Mweka"
+side = "South side, descent only"
+color = "pink"
+takes = "Descent"
+source = "OpenStreetMap"
+about = "The way down for most people who climb from the south or west. It is drawn uphill here, but it is not open for ascents."
+camps = [
+  { name = "Trailhead above Mweka Gate", height = 1990 },
+  { name = "Mweka Camp", height = 3100, at = [-3.15626, 37.36717] },
+  { name = "High Camp", height = 3950, at = [-3.13198, 37.37237] },
+  { name = "Barafu Camp", height = 4673, at = [-3.09947, 37.378] },
+]
+
+[[route]]
+id = "marangu"
+name = "Marangu"
+side = "From the southeast"
+color = "sky"
+takes = "5 to 6 days"
+source = "OpenStreetMap"
+about = "The best-known route and the only one with huts to sleep in. A steady walk to Horombo, then the high desert of the Saddle to Kibo Hut."
+camps = [
+  { name = "Marangu Gate", height = 1879 },
+  { name = "Mandara Hut", height = 2720, at = [-3.18168, 37.51336] },
+  { name = "Horombo Hut", height = 3720, at = [-3.13954, 37.43889] },
+  { name = "Kibo Hut", height = 4720, at = [-3.08177, 37.38942] },
+]
+
+[[route]]
+id = "rongai"
+name = "Rongai"
+side = "From the north, near the Kenyan border"
+color = "ochre"
+takes = "6 to 7 days"
+source = "OpenStreetMap"
+about = "The drier northern side, with camps below the crags of Mawenzi. A gentle gradient until the final night."
+camps = [
+  { name = "Rongai Gate", height = 1950 },
+  { name = "Simba Camp", height = 2671, at = [-2.98407, 37.4484] },
+  { name = "Second Cave", height = 3450, at = [-3.01661, 37.4172] },
+  { name = "Kikelewa Camp", height = 3600, at = [-3.05338, 37.44764] },
+  { name = "Mawenzi Tarn", height = 4315, at = [-3.0796, 37.45646] },
+  { name = "Kibo Hut", height = 4720, at = [-3.08177, 37.38942] },
+]
+
+[[route]]
+id = "northern"
+name = "Northern Circuit"
+side = "From the west, then around the north"
+color = "blue"
+takes = "8 to 9 days"
+source = "OpenStreetMap"
+about = "Starts as Lemosho, then goes almost all the way around Kibo. The longest and quietest route, and the best for acclimatising."
+camps = [
+  { name = "Lemosho trailhead", height = 2260 },
+  { name = "Mti Mkubwa Camp", height = 2750, at = [-2.99657, 37.175] },
+  { name = "Shira 1 Camp", height = 3610, at = [-3.01314, 37.22924] },
+  { name = "Shira 2 Camp", height = 3850, at = [-3.0545, 37.27619] },
+  { name = "Pofu Camp", height = 4033, at = [-3.02024, 37.36846] },
+  { name = "Third Cave Camp", height = 3800, at = [-3.04456, 37.41075] },
+  { name = "School Hut", height = 4800, at = [-3.06821, 37.38633] },
+]

@@ -1,0 +1,107 @@
+name = "Matterhorn"
+height = 4478
+place = "Pennine Alps, Switzerland and Italy"
+summit = [45.97643, 7.6586]
+
+# Both terrain pictures are squares centred here. A grey level times `step`, plus `base`, is a height in metres.
+centre = [45.9775, 7.667]
+near = { km = 9.4, base = 1736, step = 0.2 }
+far = { km = 60, base = 375, step = 1 }
+photographed = "7 August 2020"
+# Whose terrain and photos these are. The picture credits them.
+data = ["Copernicus", "JAXA", "swisstopo"]
+
+# Where the camera starts: compass side, degrees above level, metres away, and how far below the summit it aims.
+view = { side = 48, tilt = 11, away = 5200, below = 600 }
+# The light: a day, a good hour, an hour with a low sun for dark mode, and hours ahead of UTC.
+sun = { month = 8, day = 1, hour = 8.2, low = 6.5, utc = 2 }
+
+peaks = [
+  { name = "Dent d'Hérens", height = 4173, at = [45.97085, 7.60193] },
+  { name = "Dent Blanche", height = 4358, at = [46.03376, 7.61235] },
+  { name = "Ober Gabelhorn", height = 4063, at = [46.0386, 7.66787] },
+  { name = "Breithorn", height = 4164, at = [45.9406, 7.74769] },
+  { name = "Monte Rosa", height = 4634, at = [45.93697, 7.8674] },
+  { name = "Weisshorn", height = 4506, at = [46.1015, 7.71646] },
+]
+ice = [
+  { name = "Matterhorn Glacier", at = [45.986, 7.659] },
+  { name = "Furgg Glacier", at = [45.964, 7.693] },
+  { name = "Tiefmatten Glacier", at = [45.9785, 7.634] },
+  { name = "Zmutt Glacier", at = [45.996, 7.63801] },
+]
+
+[[route]]
+id = "hornli"
+name = "Hörnli Ridge"
+side = "Northeast ridge, Switzerland"
+color = "crimson"
+first = { when = "July 1865", by = "Edward Whymper's party of seven" }
+grade = "AD"
+source = "OpenStreetMap"
+about = "The first ascent and today's normal route. Four of the seven fell to their deaths on the way down. Fixed ropes help on the steep part above the shoulder, and the Solvay Hut at 4,003 m is for emergencies only."
+camps = [
+  { name = "Hörnlihütte", height = 3260 },
+  { name = "Solvay Hut", height = 4003, at = [45.97869, 7.66293] },
+  { name = "Shoulder", height = 4240 },
+]
+
+[[route]]
+id = "lion"
+name = "Lion Ridge"
+also = "Cresta del Leone"
+side = "Southwest ridge, Italy"
+color = "blue"
+first = { when = "July 1865", by = "Jean-Antoine Carrel and Jean-Baptiste Bich" }
+grade = "AD+"
+source = "OpenStreetMap"
+about = "Climbed three days after Whymper. From the Carrel Hut the ridge goes over Pic Tyndall to a last steep wall equipped with ropes and a ladder."
+camps = [
+  { name = "Rifugio Duca degli Abruzzi", height = 2802 },
+  { name = "Col du Lion", height = 3579, at = [45.97169, 7.64482] },
+  { name = "Carrel Hut", height = 3829, at = [45.97304, 7.64765] },
+  { name = "Pic Tyndall", height = 4241, at = [45.97429, 7.65372] },
+]
+
+[[route]]
+id = "zmutt"
+name = "Zmutt Ridge"
+side = "Northwest ridge, Switzerland"
+color = "orange"
+first = { when = "September 1879", by = "Albert Mummery, Alexander Burgener, Johann Petrus and Augustin Gentinetta" }
+grade = "D"
+source = "traced"
+about = "A snow crest, a row of rock teeth, then steep mixed ground up to the Italian summit. Long, and much quieter than the Hörnli or the Lion."
+camps = [
+  { name = "Hörnlihütte", height = 3260 },
+  { name = "Zmutt teeth", height = 3894, at = [45.98049, 7.65387] },
+  { name = "Italian summit", height = 4476, at = [45.97657, 7.65717] },
+]
+
+[[route]]
+id = "furggen"
+name = "Furggen Ridge"
+side = "Southeast ridge, on the border"
+color = "green"
+first = { when = "September 1911", by = "Mario Piacenza, Jean-Joseph Carrel and Joseph Gaspard" }
+source = "traced"
+about = "The last and hardest of the four ridges. Piacenza's party went around the overhangs near the top; they were not climbed directly until 1941."
+camps = [
+  { name = "Breuiljoch", height = 3323 },
+  { name = "Furggen shoulder", height = 4243, at = [45.97569, 7.66033] },
+]
+
+[[route]]
+id = "north-face"
+name = "North Face"
+also = "Schmid Route"
+side = "North face, Switzerland"
+color = "violet"
+first = { when = "July and August 1931", by = "Franz and Toni Schmid" }
+grade = "TD+"
+source = "traced"
+about = "One of the three great north faces of the Alps. The Schmid brothers cycled there from Munich, climbed it in two days with one bivouac, and cycled home again."
+camps = [
+  { name = "Hörnlihütte", height = 3260 },
+  { name = "Bergschrund", height = 3400 },
+]

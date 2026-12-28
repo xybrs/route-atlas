@@ -1,0 +1,10 @@
+# The mountains in the atlas, in the order they appear. Each has a folder here with the same name.
+order = [
+  "k2",
+  "nanga-parbat",
+  "rakaposhi",
+  "everest",
+  "matterhorn",
+  "kilimanjaro",
+  "musa-ka-musalla",
+]

@@ -1,0 +1,71 @@
+[package]
+name = "block"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+atlas = { path = "../atlas" }
+ground = { path = "../ground" }
+viewer = { path = "../viewer" }
+futures-util = { version = "0.3", default-features = false }
+js-sys = "0.3"
+leptos = { version = "0.8.20", features = ["csr"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+web-sys = { version = "0.3", features = [
+    "AbortController",
+    "AbortSignal",
+    "Blob",
+    "BlobPropertyBag",
+    "Clipboard",
+    "ColorSpaceConversion",
+    "console",
+    "CssStyleDeclaration",
+    "DataTransfer",
+    "Document",
+    "DomRect",
+    "DomTokenList",
+    "DragEvent",
+    "Element",
+    "Event",
+    "File",
+    "FileList",
+    "FocusOptions",
+    "History",
+    "HtmlAnchorElement",
+    "HtmlCanvasElement",
+    "HtmlDetailsElement",
+    "HtmlElement",
+    "HtmlInputElement",
+    "ImageBitmap",
+    "ImageBitmapOptions",
+    "KeyboardEvent",
+    "Location",
+    "MediaQueryList",
+    "MutationObserver",
+    "MutationObserverInit",
+    "Navigator",
+    "Performance",
+    "PointerEvent",
+    "ReadableStream",
+    "ReadableStreamDefaultReader",
+    "Request",
+    "RequestInit",
+    "ResizeObserver",
+    "Response",
+    "ScrollBehavior",
+    "ScrollToOptions",
+    "ShadowRoot",
+    "ShadowRootInit",
+    "ShadowRootMode",
+    "Storage",
+    "StorageEvent",
+    "Url",
+    "WheelEvent",
+    "Window",
+] }
