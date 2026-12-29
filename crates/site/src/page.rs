@@ -8,9 +8,9 @@ use atlas::{Mountain, NAME, Route, Units, title};
 use leptos::prelude::*;
 use std::path::Path;
 
-/// The site that this is a part of. Its first page is at the root of the same domain.
 const AUTHOR: &str = "Abdullah Waris";
-const AUTHOR_HOME: &str = "/";
+/// Where the name leads. Once the author's own site is at the root of the same domain, this can be `/`.
+const AUTHOR_HOME: &str = "https://github.com/xybrs";
 const SOURCE: &str = "https://github.com/xybrs/route-atlas";
 
 const SUMMARY: &str = "Climbing routes on K2, Everest, Nanga Parbat and more, drawn on real terrain. Turn the mountain, \

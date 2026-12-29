@@ -39,14 +39,17 @@ The atlas is one element, `<route-atlas>`. Any page on any site can hold it:
 It fills the width it gets, and turns into the phone layout when that is narrow. Set `height` in the page's styles.
 Styles don't leak in or out. The page `/embed/` shows it at work.
 
-## Part of a bigger site
+## Its address
 
-GitHub Pages can build one site out of many repositories. The one named `YOU.github.io` is the front page, and carries
-the custom domain if there is one. Every other repository with Pages switched on appears under the same domain at
-`/its-name/`. So this one is at `/route-atlas/`, and is tested and published on its own whenever `main` changes. The
-front page only needs a link.
+GitHub tests this repository and publishes it at `xybrs.github.io/route-atlas/` whenever `main` changes.
 
-The link back is at the top of `crates/site/src/page.rs`.
+It can also be one part of a bigger site. The repository named `xybrs.github.io` is then the front page, and every other
+one with Pages switched on appears under it at `/its-name/`. The front page only needs a link. The link back is at the
+top of `crates/site/src/page.rs`.
+
+To use a domain of your own, type it in under Settings > Pages > Custom domain: in the front page's repository if there
+is one, and otherwise in this one. Nothing in the code has to change. Then run the Deploy workflow once, so that link
+previews show the new address.
 
 ## Change a mountain, or add one
 
